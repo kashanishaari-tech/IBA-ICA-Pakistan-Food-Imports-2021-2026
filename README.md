@@ -36,7 +36,7 @@ External Trade Statistics
 
 https://www.pbs.gov.pk/external-trade-statistics/
 
-Period: FY 2021 to FY 2025–26
+Period: FY 2021-22 to FY 2025–26
 
 ### Variables
 
@@ -74,6 +74,7 @@ GitHub and Canva.
 To be updated after completing the analysis.
 
 ### Data Limitations
+FY 2020–21 was excluded because the required data could not be located. The analysis therefore covers five fiscal years.
 
 To be updated after data inspection.
 
