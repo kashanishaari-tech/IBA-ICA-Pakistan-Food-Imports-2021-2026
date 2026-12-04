@@ -1,19 +1,19 @@
 # Comparing Pakistan's Major Food Imports
-## Palm Oil, Soybean Oil and Tea (2020–2026)
+# Palm Oil, Soybean Oil and Tea (2020–2026)
 
 ### Course Information
 - University: IBA Karachi
 - Course: Introduction to Computer Applications
-- Group Number: [Enter group number]
+- Group Number: 5
 
 ### Group Members
 
 | Name | Role |
 |---|---|
-| [Your name] | Group Lead |
-| [Member 1] | Data Lead |
-| [Member 2] | Analysis Lead |
-| [Member 3] | Story Lead |
+| Shaari Kashani | Group Lead |
+| Huzaifa Millwala| Data Lead |
+| Aliyan Irfan | Analysis Lead |
+| Rumaisah Faisal| Story Lead |
 
 ### Main Research Question
 
