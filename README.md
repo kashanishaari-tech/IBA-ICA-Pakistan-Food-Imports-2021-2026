@@ -1,5 +1,5 @@
 # Comparing Pakistan's Major Food Imports
-# Palm Oil, Soybean Oil and Tea (2020–2026)
+# Palm Oil, Soybean Oil and Tea (2021–2026)
 
 ### Course Information
 - University: IBA Karachi
@@ -18,7 +18,7 @@
 ### Main Research Question
 
 How have import quantities and dollar spending
-changed from 2020 to 2026 across Pakistan's
+changed from 2021 to 2026 across Pakistan's
 major food commodities, and which commodity
 contributes the largest share of the food import bill?
 
@@ -36,7 +36,7 @@ External Trade Statistics
 
 https://www.pbs.gov.pk/external-trade-statistics/
 
-Period: FY 2020–21 to FY 2025–26
+Period: FY 2021 to FY 2025–26
 
 ### Variables
 
