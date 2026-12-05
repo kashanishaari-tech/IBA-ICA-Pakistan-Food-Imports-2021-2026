@@ -11,3 +11,7 @@ AI tools were used only for minor assistance—such as formatting, code syntax c
 Member 2 : Day 1 and 2 
 I used gen ai to help fix errors in my work, including code and file errors and wording mistakes in the written text.
 Gen ai was used to help code the charts so that the informaation is presented effectively. 
+
+Member 3 - Story Lead: Day 1 and 2
+Used gen ai to format markdown files, organize the poster text and speaking outline, and check python cleaning syntax.
+All numbers were verified directly against official pbs releases and our cleaned dataset.
