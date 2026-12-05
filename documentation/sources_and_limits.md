@@ -1,4 +1,4 @@
-# Sources and Data Limitations
+# Day 1
 
 # Sources and Data Limitations
 
@@ -37,3 +37,21 @@
 Annual percentage shares were calculated by dividing each commodity's annual import expenditure by the corresponding Total Food Group expenditure and multiplying by 100.
 
 Overall percentage shares were calculated using total commodity expenditure divided by total food expenditure across the entire study period.
+
+## Day 2
+## Story Lead Additions: Specific Releases, Economic Relevance & Research Questions
+
+## Specific PBS Release Files Used
+* **FY 2021–22:** `Import_June_2023.pdf` (July–June 2021–2022 Cumulative)
+* **FY 2022–23:** `Import_June_2024.pdf` (July–June 2022–2023 Cumulative, Revised)
+* **FY 2023–24:** `Import_June_2024.pdf` (July–June 2023–2024 Cumulative)
+* **FY 2024–25:** `Import_June-2026.xlsx` (July–June 2024–2025 Cumulative)
+* **FY 2025–26:** `Import_June-2026.xlsx` (July–June 2025–2026 Cumulative)
+
+## Economic Relevance
+Palm oil, soybean oil, and tea represent three of Pakistan's largest non-petroleum food import expenditures. Because cooking oil and tea are everyday household staples with price-inelastic demand, domestic consumption does not drop easily when global prices surge or the Pakistani Rupee (PKR) depreciates. Consequently, fluctuations in global edible oil and tea prices directly drain foreign exchange reserves and pass through to domestic food inflation.
+
+## Supporting Research Questions
+1. **Commodity Dominance (Descriptive):** Between FY 2021–22 and FY 2025–26, what share of Pakistan's total food import bill is driven by palm oil, soybean oil, and tea combined, and which commodity leads in USD value versus physical tonnage?
+2. **Price vs. Volume Drivers (Diagnostic):** Were year-over-year changes in USD import expenditure primarily caused by global unit-price swings (USD per Metric Ton) or shifts in physical import quantities?
+3. **Import Substitution Benchmark (Prescriptive):** Based on 5-year average expenditure, how much foreign exchange (USD) could Pakistan save annually by reducing palm and soybean oil imports by **10%** through domestic oilseed cultivation?
