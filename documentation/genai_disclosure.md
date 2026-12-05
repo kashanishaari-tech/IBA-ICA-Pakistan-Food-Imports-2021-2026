@@ -7,3 +7,7 @@ received guidance on how to actively manage github repository
 MEMBER 1: DAY 1 & 2
 The analysis, findings, and core work in this project are my own.
 AI tools were used only for minor assistance—such as formatting, code syntax checks, and small polish—rather than doing the main work.
+
+Member 2 : Day 1 and 2 
+I used gen ai to help fix errors in my work, including code and file errors and wording mistakes in the written text.
+Gen ai was used to help code the charts so that the informaation is presented effectively. 
