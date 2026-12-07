@@ -41,7 +41,7 @@ The results highlight the significant contribution of palm oil to Pakistan's foo
 ### 2. What Drove the Changes: Unit Prices vs. Quantity
 * **Unit-Price Decline Accounted for Most of the FY 2023–24 Palm Oil Drop:** In `FY 2023–24`, palm oil spending fell by **-$862.2 million** (to **$2,778.56M**). About **89% (-$769.7M)** is accounted for by the unit-price component as average import unit values fell (~$1,184/MT down to ~$927/MT), while import volume dropped by less than 3%.
 * **Tea Import Quantities Stayed Relatively Stable:** Despite costing roughly twice as much per ton as edible oils (~$2,457–$2,564/MT), tea import quantities stayed steady between **231,597 MT and 262,777 MT** every year.
-* **Implied Exchange Rate Rose Alongside PKR Expenditure:** As the implied exchange rate rose from **176.57 PKR/USD** (`FY 2021–22`) to **280.86 PKR/USD** (`FY 2025–26`), was accompanied by higher total PKR food import expenditure every year, rising from **PKR 1,591,983M** to **PKR 2,570,054M**.
+* **Implied Exchange Rate Rose Alongside PKR Expenditure:** The implied exchange rate rose from 176.57 PKR/USD (FY 2021–22) to 280.86 PKR/USD (FY 2025–26) alongside higher total PKR food import expenditure every year, rising from PKR 1,591,983M to PKR 2,570,054M.
 
 ### 3. Additional Chart Explanations
 * **Import Quantities Chart:** Compares annual physical weight (Million MT) across the three items, highlighting Palm Oil's dominance and Soybean Oil's sharp swings.
