@@ -16,7 +16,7 @@
 
 ## Data Limitations
 
-1. **Limited Time Period:** The study covers only five fiscal years. FY 2020–21 was excluded because the required data could not be located.
+1. **Limited Time Period:** The study covers five fiscal years (FY 2021–22 to FY 2025–26). FY 2020–21 is outside the selected study period.
 
 2. **Limited Commodity Coverage:** The analysis focuses on three selected commodities and does not individually examine every food import category.
 
@@ -31,6 +31,12 @@
 7. **External Factors:** Factors such as exchange rates, international market conditions, domestic production and government policies are not directly examined in the dataset.
 
 8. **Forecasting Limitations:** Five annual observations per commodity are insufficient for reliable long-term forecasting. Any proposed future target should be treated as illustrative rather than a confirmed prediction.
+
+### Commodity Selection
+The study examines three selected commodities rather than providing a comprehensive ranking of Pakistan's food imports. Other significant food imports, including wheat and pulses, are outside the scope of this analysis.
+
+### Data Comparability
+The annual observations were obtained from different PBS releases, which may reflect different revision stages. Consequently, minor differences may exist between the figures used in this study and subsequently revised trade statistics.
 
 ## Methodological Notes
 
@@ -49,9 +55,9 @@ Overall percentage shares were calculated using total commodity expenditure divi
 * **FY 2025–26:** `Import_June-2026.xlsx` (July–June 2025–2026 Cumulative)
 
 ### Economic Relevance
-Palm oil, soybean oil, and tea are three of Pakistan's biggest non-fuel food import expenses. Because cooking oil and tea are daily kitchen essentials, people keep buying them even when global prices jump or the Pakistani Rupee (PKR) loses value. As a result, whenever global prices rise or the Rupee weakens, Pakistan's import bill jumps and domestic food prices go up.
+Palm oil, soybean oil, and tea are three selected everyday consumer food imports (edible oils and tea) that collectively account for 49.53% of Pakistan's total food import bill. Because cooking oil and tea are daily kitchen essentials, people keep buying them even when global prices jump or the Pakistani Rupee (PKR) loses value. As a result, whenever global prices rise or the Rupee weakens, Pakistan's import bill jumps and domestic food prices go up.
 
 ### Supporting Research Questions
-1. **Commodity Dominance (Descriptive):** Between FY 2021–22 and FY 2025–26, how much of Pakistan's total food import bill comes from palm oil, soybean oil, and tea combined, and which item leads in USD spending versus physical weight (Metric Tons)?
+1. Expenditure Concentration (Descriptive): Between FY 2021–22 and FY 2025–26, how much of Pakistan's total food import bill is concentrated in palm oil, soybean oil, and tea combined, and which item leads in USD spending versus physical weight (Metric Tons)?
 2. **Price vs. Volume Drivers (Diagnostic):** Were year-to-year changes in USD import spending caused more by global price changes (USD per Metric Ton) or by Pakistan importing larger physical quantities?
 3. **Import Reduction Target (Prescriptive):** Based on our 5-year averages, how much USD could Pakistan save each year by cutting palm and soybean oil imports by **10%** by growing more local oilseeds?
