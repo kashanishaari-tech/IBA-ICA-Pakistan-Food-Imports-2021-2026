@@ -59,5 +59,5 @@ Palm oil, soybean oil, and tea are three selected everyday consumer food imports
 
 ### Supporting Research Questions
 1. Expenditure Concentration (Descriptive): Between FY 2021–22 and FY 2025–26, how much of Pakistan's total food import bill is concentrated in palm oil, soybean oil, and tea combined, and which item leads in USD spending versus physical weight (Metric Tons)?
-2. **Price vs. Volume Drivers (Diagnostic):** Were year-to-year changes in USD import spending caused more by global price changes (USD per Metric Ton) or by Pakistan importing larger physical quantities?
-3. **Import Reduction Target (Prescriptive):** Based on our 5-year averages, how much USD could Pakistan save each year by cutting palm and soybean oil imports by **10%** by growing more local oilseeds?
+2. **Price vs. Volume Drivers (Diagnostic):**Were year-to-year changes in USD import spending accounted for more by average unit-price shifts (USD per Metric Ton) or by changes in physical import quantities?
+3. **Import Reduction Target (Prescriptive):** Based on our 5-year averages, what is the illustrative potential USD expenditure reduction if palm and soybean oil import volumes were reduced by 10% relative to 5-year averages?
