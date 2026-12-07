@@ -44,7 +44,7 @@ Annual percentage shares were calculated by dividing each commodity's annual imp
 
 Overall percentage shares were calculated using total commodity expenditure divided by total food expenditure across the entire study period.
 
-## Day 2
+## Day 2 and 3
 ## Release Files, Economic Relevance & Research Questions — Story Lead
 
 ### Specific PBS Release Files Used
