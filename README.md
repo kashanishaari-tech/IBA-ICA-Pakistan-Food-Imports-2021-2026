@@ -1,4 +1,4 @@
-Pakistan's Food Import Bill: A Comparative Analysis of Palm Oil, Soybean Oil and Tea (2021–2026)
+### Pakistan's Food Import Bill: A Comparative Analysis of Palm Oil, Soybean Oil and Tea (2021–2026)
 
 ### Course Information
 - University: IBA Karachi
@@ -9,10 +9,10 @@ Pakistan's Food Import Bill: A Comparative Analysis of Palm Oil, Soybean Oil and
 
 | Name | Role |
 |---|---|
-| Shaari Kashani | Group Lead | 36150
-| Huzaifa Millwala| Data Lead |36137
-| Aliyan Irfan | Analysis Lead |36140
-| Rumaisah Faisal| Story Lead |36072
+| Shaari Kashani | Group Lead  36150
+| Huzaifa Millwala| Data Lead 36137
+| Aliyan Irfan | Analysis Lead 36140
+| Rumaisah Faisal| Story Lead 36072
 
 ### Main Research Question
 
@@ -64,11 +64,7 @@ Period: FY 2021-22 to FY 2025–26
 ### Tools
 
 Python, Pandas, Matplotlib, Jupyter Notebook,
-GitHub and Canva.
-
-### Key Findings
-
-To be updated after completing the analysis.
+GitHub and Canvas.
 
 ### Data Limitations
 FY 2020–21 was excluded because the required data could not be located. The analysis therefore covers five fiscal years.
