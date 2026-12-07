@@ -1,5 +1,4 @@
 # Key Findings
-# Key Findings
 
 ## Percentage Share Analysis — Group Lead
 
